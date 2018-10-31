@@ -1,6 +1,6 @@
 # End user report
 
-Is report was prepared by me (Andrew Chetcuti) a student from Wright State University (Design of Information Systems). In this class we used this program to teach use about working remotely with a large team of designers. We were to find issues, when found errors we were to correct then. Using git we were to commit them and request a pull on our changes. 
+This is a report was prepared by me (Andrew Chetcuti) a student from Wright State University (Design of Information Systems). In this class we used this program to teach use about working remotely with a large team of designers. We were to find issues, when found errors we were to correct then. Using git we were to commit them and request a pull on our changes. 
 As I used this program I found many quirks in it and decided to prepare a report from the view of a user, not a programmer. This is what I found. 
 <p>Create new account, if you enter 3 names, the second name listed is the name you are welcomed back by. </P
 
