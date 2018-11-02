@@ -12,7 +12,7 @@
 1. Enhancements - items that improve flow or design
 1. Build System - coordinating different systems to work together.
 1. Invalid - something that is wrong or just doesn't belong
-1. Questions - developers come up with question for the team
+1. Questions - developers come up with question for the team to discuss
 1. Help Wanted - developers need clarification or code issues
 ***
 ### Navigation Menu Items
@@ -27,7 +27,7 @@
 **Modules** - There is no help on this screen, nothing to advise the user what to do next. I guess this screen is activated after you have add requirements and tasks to your modules. This is the only way I could get it to activate. It shows completed tasks, requirements and courses.
 
 
-**Modules** -  There is no help on this screen, nothing to advise the user what to do next. First there is no way to easily get out of the module screen. You can use the Calendar Icon, that frees up the other controls, or you can use the Open Profile or the New Profile controls. Once you are in the modules screen, you have to double-click the module you want to edit. From there you can add New Requirements or New tasks, these are explained in detail later on in this report. 
+**Modules** -  There is no help on this screen, nothing to advise the user what to do next. First there is no way to easily get out of the module screen. You can use the Calendar Icon, that frees up the other controls, or you can use the Open Profile or the New Profile controls. Once you are in the modules screen, you have to double-click the module you want to edit. From there you can add New Requirements or New tasks, these are explained in detail later on in this report. I was unable to add a new module
 
 **Study Profiles.** -  There is no help on this screen, nothing to advise the user what to do next. Once you select a profile from the import hub, you should be able to start to adjust the profile. There is no indication of how you are to start this process. All you can do from this screen is set the profile as current. There is no way to get off of this screen. The only other items that you can get to is New Profile or Open Profile. In this screen I as only able to get out of it by clicking on the calendar icon. From here you need to go to the Study Dashboard.
 
@@ -38,7 +38,7 @@
 
 **Import Hub File** - This link works well. I do believe that the name should be changed, as most user won't understand what a hub file is. 
 
-**Gantt Chart** - The only thing on this screen display are a list of tasks completed, tasks started, possible to start, and not possible to start. The Save button is not operational. 
+**Gantt Chart** - The only thing on this screen is a display of tasks completed, tasks started, possible to start, and not possible to start. The Save button is not operational. 
 
 ***
 
@@ -69,7 +69,18 @@
 
 **Calendar Icon** - At this point the only thing the calendar icon does change screens to where the calendar should be. There is no calendar visible, just a blank screen. It does have an unintended function of, when clicked on it give usability back to all the functions of the navigation bar.  
 
-**Plus Icon** - This icon appears in all the GUI headers, and is misleading. It is used to add an activity. Every time I see it, I get the impression that I should be able to add an item of the screen I'm on. For example, if I am on the module screen, I should be able to click that icon and add a module to my planner. 
+**Plus Icon** - This icon appears in all the GUI headers n the upper right hand corner, and is misleading. It is used to add an activity. Every time I see it, I get the impression that I should be able to add an item of the screen I'm on. For example, if I am on the module screen, I should be able to click that icon and add a module to my planner. 
+
+***
+## Summary
+Overall this program is starting to come together. The major issue I feel is there is a lot little things that will cause user frustrations. 
+1. No help on the screens, you either need to go to a website or download a pdf.
+1. Tab order is not well thought out
+1. Icons that don't work
+1. Icons that are misleading
+1. Naming conventions of text boxes
+1. All screens should have a back button, or a close button
+
 
 Report written September 28, 2018
 
