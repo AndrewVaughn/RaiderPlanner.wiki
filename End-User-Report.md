@@ -41,7 +41,7 @@
 
 ## Pop Ups
 **Create a new Account** 
-(New profile pop-up)
+
 1. No punctuation allowed
 1. You can't use "Mr. or Mrs."
 1. You can't use "LastName, FirstName"
@@ -64,7 +64,7 @@
  ***
 ## Icons
 
-**Calendar Icon** - At this point the only thing the calendar icon does change screens to where the calendar should be. There is no calendar visible. Only a blank screen.
+**Calendar Icon** - At this point the only thing the calendar icon does change screens to where the calendar should be. There is no calendar visible, just a blank screen.
 
-** Plus Icon - This icon appears in all the GUI headers, and is misleading. Every time I see it, I get the impression that I should be able to add an item of the screen I'm on. For example, if I am on the module screen, I should be able to click that icon and add a module to my planner. 
+**Plus Icon** - This icon appears in all the GUI headers, and is misleading. Every time I see it, I get the impression that I should be able to add an item of the screen I'm on. For example, if I am on the module screen, I should be able to click that icon and add a module to my planner. 
 
