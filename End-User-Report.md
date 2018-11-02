@@ -1,6 +1,5 @@
-## Why this report
-***
-<p>Report written October 5, 2018</p>
+## Why an End User Report 
+
 <p> As I started to work with the program it occurred to me that all the testing and improvements were from a engineering or programming view, not from a end user view. So as I was looking for issues to work on, I notice there was a very limited amount of help. So, I started writing done how to use this program, I did this form the perspective of an end user, and noticed some quirks in how this programmed flowed. In the end I had a report that documented how, at this point in time of development, a end user would like to use this program. To start things off, first there is a brief outline of the course, followed by details of what I discovered as a user of this system. <p/>
 
 ***
@@ -71,4 +70,6 @@
 **Calendar Icon** - At this point the only thing the calendar icon does change screens to where the calendar should be. There is no calendar visible, just a blank screen. It does have an unintended function of, when clicked on it give usability back to all the functions of the navigation bar.  
 
 **Plus Icon** - This icon appears in all the GUI headers, and is misleading. It is used to add an activity. Every time I see it, I get the impression that I should be able to add an item of the screen I'm on. For example, if I am on the module screen, I should be able to click that icon and add a module to my planner. 
+
+Report written September 28, 2018
 
