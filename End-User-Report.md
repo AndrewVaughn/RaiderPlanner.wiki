@@ -73,6 +73,7 @@
 
 ***
 ## Summary
+
 Overall this program is starting to come together. The major issue I feel is there is a lot little things that will cause user frustrations. 
 1. No help on the screens, you either need to go to a website or download a pdf.
 1. Tab order is not well thought out
@@ -80,6 +81,7 @@ Overall this program is starting to come together. The major issue I feel is the
 1. Icons that are misleading
 1. Naming conventions of text boxes
 1. All screens should have a back button, or a close button
+1. Buttons that do the same task, should be labelled the same across all screens
 
 
 Report written September 28, 2018
