@@ -1,4 +1,4 @@
-## Detailed How To Use Instructions 
+## Detailed Instructions 
 
 <p> Now that you have downloaded RaiderPlanner, it is time to start using it. The following is a detail report on how to use this program.  <p/>
 
@@ -31,12 +31,12 @@ This is where you navigate through the program. There is a list of 9 different i
 **THE ACTIVITY ICON(+)** - this item is used to create new activities. 
 
 
-**REQUIREMENT** - A requirement is section of coursework that needs to be completed successfully if you want to pass the course.
+**REQUIREMENT** - A requirement is section of coursework that needs to be completed successfully if you want to pass the course. Requirements can be added in the Modules section only.
 
-**TASKS** - A task is some sort of work that is going to help you complete a requirement. For, example the TASK could be study group, for a REQUIREMENT that is an exam. 
+**TASKS** - A task is some sort of work that is going to help you complete a requirement. For, example the TASK could be study group, for a REQUIREMENT that is an exam. Tasks can be added in the Modules section only.
 
 
-**DEPENDENCIES** - These are tasks that can be associated with a REQUIREMENT. They are just tasks that populate the dependencies list. 
+**DEPENDENCIES** - The tasks that you enter will become dependencies that you can add to the any requirement that you added. For instance, you have a requirement to read 4 books, and you added a task for each book. Once you have read one of those books you can remove that task, then your requirements list will be updated, as well as your progress on the Gantt chart. All the tasks that you have added will show, select the one that you want associated with that requirement. 
 
 ***
 **SCREENS AND INSTRUCTIONS**
@@ -88,15 +88,101 @@ To Delete a Milestone
 2. In the popup window select it again, from the tasks window.
 3. The remove button is now active, click it. 
 
-***The Navigation Menu item 5: Modules - This screen shows the different modules in your profile. You can edit these modules here. 
+***
+
+**The Navigation Menu item 5: Modules** - This screen shows the different modules in your profile. You can edit these modules here. 
 
 How to Edit
+
 1. Double Click on the Module you want to edit. This opens that module
 2. Double Click on the assignment you want to edit. This opens up that assignment
 3. Now you can add or deleted Requirements or Tasks. 
 4. Once you are done editing, use the back arrows to return to the main page of Modules
-**
+5. You will notice a new button in the upper right-hand corner "Generate a Ganttish Diagram". (explained later)
 
-***The Navigation Menu item 6: Study Profiles***
+***
+
+**The Navigation Menu item 6: Study Profiles** - When you choose a profile, that profile will be populated in this screen. 
+
+How to Add a Profile
+1. Double Click the profile
+2. From the popup window, click on set as current
+3. Click OK
+
+How to Delete a Profile
+1. Double click the profile
+2. Click on Delete
+3. Click OK
+
+***
+**Navigation Menu Item 7: Chat** - This is an instant messaging system. Once you a connection  can start chatting, If the person you are chatting with is on line it is just like instant messaging, if not the message will be waiting for that individual when they log in. 
+
+How to Use Chat
+1. Click on it and the chat window pops up. 
+2. Enter you W number
+3. Enter the host W number. 
+
+***
+**Navigation Menu Item 8: Help** - This item takes you to an website that has an overview of how to use this program. 
+
+***
+
+**Navigation Menu Item 9: Import Hub File** - This item takes you to a database of profiles.
+
+How to Use
+1. Select the profile you want
+2. Click open
+3. That profile is now loaded into RaiderPlanner
+
+***
+**FUNCTIONS AND INSTRUCTIONS**
+***
+**Requirement Function**
+
+How to Add
+	
+1. First click on the button in the lower left-hand corner, the popup window for new requirements shows up.	
+2. First you name the task 
+3. Next, enter the estimated time to complete the task, 
+4. Next, enter the details that will help remind you of what is needed to complete the requirement.
+4. Next, enter the number of items it took complete the task (i.e.  4 hours, 2 books)
+5. Next, enter the type of items that it will take to complete the requirement. Items like videos watched, words written etc. 
+6. If the type is not in the list, you can add a new type. Next to the Quantity type drop down you will see a button with a plus sign symbol. Click on this button and an input box will appear. Enter the new type, click add and the list will be updated. 
+7. Next, click OK and your done. 
+
+How to Delete 
+
+The only way to delete a requirement is to complete it. 
+
+***
+**Task Function**
+
+How to Add
+1.	Click on the Add a new Task button. This will direct you to The Create a new Task popup.
+2.	Add the name of the Task.
+3.	Add the weight that is task holds. Weighting is what percentage of your final grade this task has. For example, if your course only had four exams, then each exam would be weighted at 25
+4.	Enter any details that will help with completely this task.
+5.	Enter the deadline for this task, or the due date. 
+6.	In the task type drop down box is where you will select the description of  books you need to read, videos to watch, words to be written, questions that need answered, or other.
+7.	If the type is not in the list, you can add a new type. Next to the Quantity type dropdown you will see a button with an eclipse symbol. Click on this button and an input box will appear. Enter the new type, click add and the list will be updated.
+8.	If you need to change the type you entered there is a button to the right with a “-“. Click on it and it will reset the type to nothing. 
+9.	If there are requirements that are needed to complete this task you can add them here as well. Click on the add button below the requirements box and follow the procedure for adding a new requirement.  
+10.	Next, you can add a dependency, click the add button and a list of dependencies will pop up. Choose the dependency you want and click add. 
+11.	Click OK
+
+When a task has been completed, you can click on that task. Once it is shows, the “mark as completed” button will be active, click it and that task is highlight in a different color  
+
+***
+
+**How to remove a Task or Requirement**
+
+***
+To remove a Task of Requirement, just highlight the one you want to delete. The remove button at the bottom left becomes active.
+***
+
+**Generate A Ganttish Diagram**
+
+what is it. After you have entered the tasks and requirements that you want, you will be able to create a Gantt type Chart. This is a visual representation of all your task for that course.  You can generate a Gantt Chart for each course. It gives a breakdown of what you have completed, tasks that you have started, tasks that can be started, and those that can be started(i.e. a future lecture). You can save this progress report on your hard drive, if you wish. One can print it out then and have a paper copy of it, if you wanted to. 
+***
 
 
