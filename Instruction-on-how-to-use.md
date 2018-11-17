@@ -161,7 +161,7 @@ How to Add
 1.	Click on the Add a new Task button. This will direct you to The Create a new Task popup.
 2.	Add the name of the Task.
 3.	Add the weight that is task holds. Weighting is what percentage of your final grade this task has. For example, if your course only had four exams, then each exam would be weighted at 25
-4.	Enter any details that will help with completely this task.
+4.	Enter any details that will help with completing this task.
 5.	Enter the deadline for this task, or the due date. 
 6.	In the task type drop down box is where you will select the description of  books you need to read, videos to watch, words to be written, questions that need answered, or other.
 7.	If the type is not in the list, you can add a new type. Next to the Quantity type dropdown you will see a button with an eclipse symbol. Click on this button and an input box will appear. Enter the new type, click add and the list will be updated.
