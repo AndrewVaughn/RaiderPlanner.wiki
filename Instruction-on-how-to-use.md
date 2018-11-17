@@ -36,7 +36,7 @@ This is where you navigate through the program. There is a list of 9 different i
 **TASKS** - A task is some sort of work that is going to help you complete a requirement. For, example the TASK could be study group, for a REQUIREMENT that is an exam. Tasks can be added in the Modules section only.
 
 
-**DEPENDENCIES** - The tasks that you enter will become dependencies that you can add to the any requirement that you added. For instance, you have a requirement to read 4 books, and you added a task for each book. Once you have read one of those books you can remove that task, then your requirements list will be updated, as well as your progress on the Gantt chart. All the tasks that you have added will show, select the one that you want associated with that requirement. 
+**DEPENDENCIES** - The tasks that you enter will become dependencies that you can add to any requirement that you added. For instance, you have a requirement to read 4 books, and you added a task for each book. Once you have read one of those books you can remove that task, then your requirements list will be updated, as well as your progress on the Gantt chart. All the tasks that you have added will show, select the one that you want associated with that requirement. 
 
 ***
 **SCREENS AND INSTRUCTIONS**
@@ -69,11 +69,11 @@ How to Open an Existing file
 
 ***
 
-**Navigation Menu item 3: The Study Dashboard** - This is the main screen of the program, you can see all your modules here and can navigate to then. When you click on the square icon of the Module (course) you want to edit, it will take you to the modules screen. Once there you can edit the module
+**Navigation Menu item 3: The Study Dashboard** - This is the main screen of the program, you can see all your modules here and can navigate to then directly. When you click on the square icon of the Module (course) you want to edit, it will take you to the modules screen. Once there you can edit the module
 
 ***
 
-**The Navigation Menu item 4: Milestones** - This is where you can add dependencies, from a task list that you created. This screen tracks important dates and event of requirements, activities and tasks. Your milestones are listed with all the pertinent information, like deadlines, tasks that have been completed as well as showing your progress. 
+**The Navigation Menu item 4: Milestones** - This is where you can add dependencies, from a task list that you created. This screen tracks important dates and events of requirements, activities and tasks. Your milestones are listed with all the pertinent information, like deadlines, tasks that have been completed as well as showing your progress. 
 
 To Add a Milestone 
 1.	Click on the add milestone.
@@ -115,7 +115,7 @@ How to Delete a Profile
 3. Click OK
 
 ***
-**Navigation Menu Item 7: Chat** - This is an instant messaging system. Once you a connection  can start chatting, If the person you are chatting with is on line it is just like instant messaging, if not the message will be waiting for that individual when they log in. 
+**Navigation Menu Item 7: Chat** - This is an instant messaging system. Once you get a connection can start chatting, If the person you are chatting with is on line it is just like instant messaging, if not the message will be waiting for that individual when they log in. 
 
 How to Use Chat
 1. Click on it and the chat window pops up. 
@@ -152,7 +152,7 @@ How to Add
 
 How to Delete 
 
-The only way to delete a requirement is to complete it. 
+The only way to remove a requirement is to complete it. 
 
 ***
 **Task Function**
@@ -182,7 +182,7 @@ To remove a Task of Requirement, just highlight the one you want to delete. The 
 
 **Generate A Ganttish Diagram**
 
-what is it. After you have entered the tasks and requirements that you want, you will be able to create a Gantt type Chart. This is a visual representation of all your task for that course.  You can generate a Gantt Chart for each course. It gives a breakdown of what you have completed, tasks that you have started, tasks that can be started, and those that can be started(i.e. a future lecture). You can save this progress report on your hard drive, if you wish. One can print it out then and have a paper copy of it, if you wanted to. 
+What is it?. After you have entered the tasks and requirements that you want, you will be able to create a Gantt type Chart. This is a visual representation of all your task for that course.  You can generate a Gantt Chart for each course. It gives a breakdown of what you have completed, tasks that you have started, tasks that can be started, and those that can"t be started(i.e. a future lecture). You can save this progress report on your hard drive, if you wish. One can print it out then and have a paper copy of it, if you wanted to. 
 ***
 
 
