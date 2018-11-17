@@ -1,10 +1,10 @@
 ## Detailed Instructions 
 
-<p> Now that you have downloaded RaiderPlanner, it is time to start using it. The following is a detail report on how to use this program.  <p/>
+Now that you have downloaded RaiderPlanner, it is time to start using it. The following is a detail report on how to use this program. 
 
 ***
 **THE BASICS**
-<p>The first thing to know is that when you want to move from one screen to another you must use the navigation bar. The only time you have back arrows is when you are in the Modules, and you are adding items to that specific course. The first couple of screens are setting up your account, then saving your account. After that, you get to the meat of the program and there are four icons you should be aware of, and they are The Navigation Menu, the Message Icon, The Calendar Icon and the Add Activity Icon, which is a + sign.</p>
+The first thing to know is that when you want to move from one screen to another you must use the navigation bar. The only time you have back arrows is when you are in the Modules, and you are adding items to that specific course. The first couple of screens are setting up your account, then saving your account. After that, you get to the meat of the program and there are four icons you should be aware of, and they are The Navigation Menu, the Message Icon, The Calendar Icon and the Add Activity Icon, which is a + sign.
 
 ***
 **DESCRIPTIONS**
