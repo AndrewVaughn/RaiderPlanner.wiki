@@ -1,4 +1,6 @@
-##The Following is an update from the User End Report. 
+## The Following is an update from the User End Report. 
+***
+As I continued to use this program as a end user I came across a few more items of concern.
 ***
 **PROGRAMMING ISSUES**
 ***
